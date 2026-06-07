@@ -1,0 +1,13 @@
+{
+  "name": "random-cli",
+  "version": "1.0.0",
+  "description": "Simple CLI for generating random strings.",
+  "main": "random-cli.js",
+  "bin": {
+    "rand": "./random-cli.js"
+  },
+  "scripts": {
+    "test": "node random-cli.js 16 all"
+  },
+  "license": "MIT"
+}
